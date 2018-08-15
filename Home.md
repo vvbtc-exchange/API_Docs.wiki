@@ -2,7 +2,7 @@
 
 ### 请求说明：
 
-1.访问地址 :https://api2.vvbtc.com
+1.访问地址：https://api2.vvbtc.com
 
 2.签名认证 :目前关于apikey申请和修改，请在“个人中心 - API管理”页面进行相关操作。其中AccessKey为API 访问		        密钥，SecretKey为用户对请求进行签名的密钥（仅申请时可见）。 
 
@@ -635,7 +635,6 @@
 
 | 参数名    | 必选 | 类型   | 说明                                                      |
 | :-------- | :--- | :----- | --------------------------------------------------------- |
-| userId    | 是   | string | 用户ID                                                    |
 | nonceStr  | 是   | string | 随机字符串                                                |
 | timestamp | 是   | string | 时间戳                                                    |
 | accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |

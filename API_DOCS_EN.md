@@ -1,6 +1,6 @@
 
 
-### 请求说明：
+### VVBTC API document：
 
 1.**Access address:** https://api2.vvbtc.com
 
